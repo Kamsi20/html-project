@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--form in html-->
+    <form action="" method="">
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <!--Test input-->
+        <label for="name">Name</label>
+        <input type="name" id="name" name="name" required>
+     <br>
+        <!--email input-->
+        <label for="email">Email</label>
+        <input type="email" id="name" name="name" required>
+    <br>
+        <!--password input-->
+        <label for="password">password:</label> 
+        <input type="password" id="passward" name="passward" value="tree" required>
+    <br>
+        <!--Number input-->
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" required>
+    <br>
+        <!--Date input-->
+        <label for="birthdate">DOB:</label>
+        <input type="date" id="birthdate" name="birthdate" required>
+    <br>
+
+    <legend>Gender</legend>
+
+    <input type="radio" id="male" id>
+    <label for="Male">Male</label>
+    <br>
+    <input type="radio" id="female" id>
+    <label for="female">female</label>
+    <br>
+        <input type="checkbox" id="newsletter" id>
+        <label for="newsletter">newsletter</label>
+        <br>
+        <!-- Dropdown select -->
+         <label for="country"> Country</label>
+         <select name="country" id="country" name="country">
+          <option value="">Select a country</option>
+          <option value="us">United States</option>
+          <option value="uk">United Kingdom</option>
+          <option value="ca">Canada</option>
+         </select>
+        <br>
+         <!-- Textarea -->
+          <label for="comments">Comments</label>
+          <textarea name="comments" id="comment" rows="4" cols="50"></textarea>
+        <br>
+          <!-- file upload -->
+           <label for="file">Upload file</label>
+           <input type="file" name="file" accept=".pdf, .doc, .docx">
+        <br>
+           <!-- Submit button -->
+            <input type="submit" value="Submit">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset Form</button>
+            </input>    
+    </fieldset>
+    </form>
+</body>
+</html>
